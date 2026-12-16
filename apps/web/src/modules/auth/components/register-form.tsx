@@ -39,7 +39,7 @@ export function RegisterForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <div>
-        <label htmlFor="name" className="block text-sm font-medium">
+        <label htmlFor="name" className="mb-1 block text-sm font-medium">
           {t("name")}
         </label>
         <input
@@ -49,11 +49,11 @@ export function RegisterForm() {
           maxLength={100}
           autoComplete="name"
           disabled={isLoading}
-          className="mt-1 block w-full rounded-md border px-3 py-2"
+          className="block w-full rounded-md border px-3 py-2"
         />
       </div>
       <div>
-        <label htmlFor="email" className="block text-sm font-medium">
+        <label htmlFor="email" className="mb-1 block text-sm font-medium">
           {t("email")}
         </label>
         <input
@@ -64,11 +64,11 @@ export function RegisterForm() {
           maxLength={254}
           autoComplete="email"
           disabled={isLoading}
-          className="mt-1 block w-full rounded-md border px-3 py-2"
+          className="block w-full rounded-md border px-3 py-2"
         />
       </div>
       <div>
-        <label htmlFor="password" className="block text-sm font-medium">
+        <label htmlFor="password" className="mb-1 block text-sm font-medium">
           {t("password")}
         </label>
         <input
@@ -80,11 +80,11 @@ export function RegisterForm() {
           maxLength={128}
           autoComplete="new-password"
           disabled={isLoading}
-          className="mt-1 block w-full rounded-md border px-3 py-2"
+          className="block w-full rounded-md border px-3 py-2"
         />
       </div>
       <div>
-        <label htmlFor="confirmPassword" className="block text-sm font-medium">
+        <label htmlFor="confirmPassword" className="mb-1 block text-sm font-medium">
           {t("confirmPassword")}
         </label>
         <input
@@ -96,7 +96,7 @@ export function RegisterForm() {
           maxLength={128}
           autoComplete="new-password"
           disabled={isLoading}
-          className="mt-1 block w-full rounded-md border px-3 py-2"
+          className="block w-full rounded-md border px-3 py-2"
         />
       </div>
       {error && (

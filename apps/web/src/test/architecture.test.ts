@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, globSync, readdirSync, readFileSync } from "node:fs";
 import { extname, join, relative } from "node:path";
 import { describe, expect, it } from "vitest";
 
@@ -78,6 +78,15 @@ describe("web application boundaries", () => {
     );
 
     expect(missing).toEqual([]);
+  });
+
+  it("keeps CSS Modules out of web and shared UI source", () => {
+    const modules = globSync(
+      ["apps/web/src/**/*.module.{css,scss,sass}", "packages/ui/src/**/*.module.{css,scss,sass}"],
+      { cwd: join(appRoot, "..", "..") },
+    );
+
+    expect(modules).toEqual([]);
   });
 
   it("keeps domain-neutral layers independent from modules", () => {

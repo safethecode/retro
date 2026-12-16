@@ -86,6 +86,14 @@ rules, but it must not weaken this contract.
 - Prefer composition over boolean-heavy components and avoid premature memoization.
 - Keep state as close as possible to its owner. Do not mirror derivable values in state.
 - Preserve keyboard behavior, labels, focus handling, and semantic HTML when changing UI.
+- Use StyleX for component styles in apps that configure it. Until StyleX is configured in this
+  starter, use the existing Tailwind CSS utilities and shadcn/ui components.
+- Do not create or import CSS Modules (`*.module.css`, `*.module.scss`, `*.module.sass`) in the web
+  app or shared UI. Keep global styles and theme definitions in the existing `styles/globals.css` files.
+- Use the parent's `gap` for consistent spacing in a vertical stack. When a specific gap needs a
+  margin, put it on the preceding sibling with `marginBottom` or `marginBlockEnd` (`mb-*` in
+  Tailwind). Do not use `marginTop` or `marginBlockStart` (`mt-*` in Tailwind) on the following
+  sibling to create that gap.
 - shadcn/ui files are owned source after generation. Review updates; do not run `ui:update` as an
   unrelated cleanup.
 - The narrow Biome overrides under `packages/ui/src/components` document upstream shadcn patterns.

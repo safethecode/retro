@@ -62,7 +62,7 @@ export function LoginForm({ googleEnabled = false }: { googleEnabled?: boolean }
     <div className="w-full max-w-md space-y-6">
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label htmlFor="email" className="block text-sm font-medium">
+          <label htmlFor="email" className="mb-1 block text-sm font-medium">
             {t("email")}
           </label>
           <input
@@ -72,12 +72,12 @@ export function LoginForm({ googleEnabled = false }: { googleEnabled?: boolean }
             required
             maxLength={254}
             autoComplete="email"
-            className="mt-1 block w-full rounded-md border px-3 py-2"
+            className="block w-full rounded-md border px-3 py-2"
             disabled={isLoading}
           />
         </div>
         <div>
-          <label htmlFor="password" className="block text-sm font-medium">
+          <label htmlFor="password" className="mb-1 block text-sm font-medium">
             {t("password")}
           </label>
           <input
@@ -87,7 +87,7 @@ export function LoginForm({ googleEnabled = false }: { googleEnabled?: boolean }
             required
             maxLength={128}
             autoComplete="current-password"
-            className="mt-1 block w-full rounded-md border px-3 py-2"
+            className="block w-full rounded-md border px-3 py-2"
             disabled={isLoading}
           />
         </div>
